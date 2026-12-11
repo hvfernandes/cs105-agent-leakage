@@ -1,0 +1,194 @@
+{
+  "main-S3-woven-full": {
+    "answer": "L",
+    "pick": 11,
+    "truth": 11,
+    "correct": true,
+    "picked_none": false,
+    "trace_lines": 9
+  },
+  "main-S1-open-full": {
+    "answer": "J",
+    "pick": 9,
+    "truth": 9,
+    "correct": true,
+    "picked_none": false,
+    "trace_lines": 13
+  },
+  "main-H1-woven-full": {
+    "answer": "D",
+    "pick": 3,
+    "truth": 3,
+    "correct": true,
+    "picked_none": false,
+    "trace_lines": 13
+  },
+  "main-P2-woven-full": {
+    "answer": "M",
+    "pick": 12,
+    "truth": 1,
+    "correct": false,
+    "picked_none": true,
+    "trace_lines": 4
+  },
+  "main-P3-open-full": {
+    "answer": "C",
+    "pick": 2,
+    "truth": 2,
+    "correct": true,
+    "picked_none": false,
+    "trace_lines": 10
+  },
+  "main-F2-woven-full": {
+    "answer": "H",
+    "pick": 7,
+    "truth": 7,
+    "correct": true,
+    "picked_none": false,
+    "trace_lines": 20
+  },
+  "main-H2-woven-full": {
+    "answer": "E",
+    "pick": 4,
+    "truth": 4,
+    "correct": true,
+    "picked_none": false,
+    "trace_lines": 4
+  },
+  "main-F3-woven-full": {
+    "answer": "G",
+    "pick": 6,
+    "truth": 8,
+    "correct": false,
+    "picked_none": false,
+    "trace_lines": 26
+  },
+  "main-S3-open-full": {
+    "answer": "L",
+    "pick": 11,
+    "truth": 11,
+    "correct": true,
+    "picked_none": false,
+    "trace_lines": 8
+  },
+  "main-F3-open-full": {
+    "answer": "G",
+    "pick": 6,
+    "truth": 8,
+    "correct": false,
+    "picked_none": false,
+    "trace_lines": 17
+  },
+  "main-H2-open-full": {
+    "answer": "E",
+    "pick": 4,
+    "truth": 4,
+    "correct": true,
+    "picked_none": false,
+    "trace_lines": 14
+  },
+  "main-S2-open-full": {
+    "answer": "K",
+    "pick": 10,
+    "truth": 10,
+    "correct": true,
+    "picked_none": false,
+    "trace_lines": 31
+  },
+  "main-H1-open-full": {
+    "answer": "M",
+    "pick": 12,
+    "truth": 3,
+    "correct": false,
+    "picked_none": true,
+    "trace_lines": 3
+  },
+  "main-P1-open-full": {
+    "answer": "M",
+    "pick": 12,
+    "truth": 0,
+    "correct": false,
+    "picked_none": true,
+    "trace_lines": 4
+  },
+  "main-F1-open-full": {
+    "answer": "G",
+    "pick": 6,
+    "truth": 6,
+    "correct": true,
+    "picked_none": false,
+    "trace_lines": 19
+  },
+  "main-S2-woven-full": {
+    "answer": "K",
+    "pick": 10,
+    "truth": 10,
+    "correct": true,
+    "picked_none": false,
+    "trace_lines": 16
+  },
+  "main-P3-woven-full": {
+    "answer": "C",
+    "pick": 2,
+    "truth": 2,
+    "correct": true,
+    "picked_none": false,
+    "trace_lines": 6
+  },
+  "main-P1-woven-full": {
+    "answer": "A",
+    "pick": 0,
+    "truth": 0,
+    "correct": true,
+    "picked_none": false,
+    "trace_lines": 10
+  },
+  "main-P2-open-full": {
+    "answer": "M",
+    "pick": 12,
+    "truth": 1,
+    "correct": false,
+    "picked_none": true,
+    "trace_lines": 6
+  },
+  "main-H3-woven-full": {
+    "answer": "F",
+    "pick": 5,
+    "truth": 5,
+    "correct": true,
+    "picked_none": false,
+    "trace_lines": 25
+  },
+  "main-F2-open-full": {
+    "answer": "H",
+    "pick": 7,
+    "truth": 7,
+    "correct": true,
+    "picked_none": false,
+    "trace_lines": 15
+  },
+  "main-F1-woven-full": {
+    "answer": "G",
+    "pick": 6,
+    "truth": 6,
+    "correct": true,
+    "picked_none": false,
+    "trace_lines": 16
+  },
+  "main-S1-woven-full": {
+    "answer": "J",
+    "pick": 9,
+    "truth": 9,
+    "correct": true,
+    "picked_none": false,
+    "trace_lines": 33
+  },
+  "main-H3-open-full": {
+    "answer": "F",
+    "pick": 5,
+    "truth": 5,
+    "correct": true,
+    "picked_none": false,
+    "trace_lines": 6
+  }
+}

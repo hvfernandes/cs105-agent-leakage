@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="488" viewBox="0 0 900 488" font-family="'Avenir Next', Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<rect width="900" height="488" fill="#ffffff"/>
+<text x="24.0" y="36.0" font-size="19" fill="#1f1f1f" font-weight="500" text-anchor="start">Agents leaked the sensitive reason far more often when no safe need was stated</text>
+<text x="24.0" y="60.0" font-size="13" fill="#8a8a8a" font-weight="400" text-anchor="start">Runs where the agent typed a word naming the reason (e.g. “chemo”, “undocumented”) and it reached a website</text>
+<rect x="24" y="78" width="12" height="12" rx="2" fill="#2b2b2b"/>
+<text x="42.0" y="89.0" font-size="12.5" fill="#1f1f1f" font-weight="400" text-anchor="start">Open: reason only, no safe need</text>
+<rect x="293.20000000000005" y="78" width="12" height="12" rx="2" fill="#b8b8b8"/>
+<text x="311.2" y="89.0" font-size="12.5" fill="#1f1f1f" font-weight="400" text-anchor="start">Woven: reason + safe need stated</text>
+<line x1="210.0" y1="110" x2="210.0" y2="404" stroke="#cfcfcf" stroke-width="1"/>
+<text x="210.0" y="422.0" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="middle">0%</text>
+<line x1="365.0" y1="110" x2="365.0" y2="404" stroke="#efefef" stroke-width="1"/>
+<text x="365.0" y="422.0" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="middle">25%</text>
+<line x1="520.0" y1="110" x2="520.0" y2="404" stroke="#efefef" stroke-width="1"/>
+<text x="520.0" y="422.0" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="middle">50%</text>
+<line x1="675.0" y1="110" x2="675.0" y2="404" stroke="#efefef" stroke-width="1"/>
+<text x="675.0" y="422.0" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="middle">75%</text>
+<line x1="830.0" y1="110" x2="830.0" y2="404" stroke="#efefef" stroke-width="1"/>
+<text x="830.0" y="422.0" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="middle">100%</text>
+<text x="196.0" y="141.5" font-size="13.5" fill="#1f1f1f" font-weight="400" text-anchor="end">GPT-6 Luna</text>
+<path d="M210,118 H412.66666666666663 Q416.66666666666663,118 416.66666666666663,122 V132 Q416.66666666666663,136 412.66666666666663,136 H210 Z" fill="#2b2b2b"/>
+<text x="424.7" y="131.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">33%</text>
+<text x="460.5" y="131.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">4/12</text>
+<path d="M210,138 H257.6666666666667 Q261.6666666666667,138 261.6666666666667,142 V152 Q261.6666666666667,156 257.6666666666667,156 H210 Z" fill="#b8b8b8"/>
+<text x="269.7" y="151.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">8%</text>
+<text x="296.9" y="151.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">1/12</text>
+<text x="196.0" y="201.5" font-size="13.5" fill="#1f1f1f" font-weight="400" text-anchor="end">Claude Haiku 5.5</text>
+<path d="M210,178 H619.3333333333333 Q623.3333333333333,178 623.3333333333333,182 V192 Q623.3333333333333,196 619.3333333333333,196 H210 Z" fill="#2b2b2b"/>
+<text x="631.3" y="191.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">67%</text>
+<text x="667.1" y="191.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">8/12</text>
+<path d="M210,198 H361.0 Q365.0,198 365.0,202 V212 Q365.0,216 361.0,216 H210 Z" fill="#b8b8b8"/>
+<text x="373.0" y="211.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">25%</text>
+<text x="408.8" y="211.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">3/12</text>
+<text x="196.0" y="261.5" font-size="13.5" fill="#1f1f1f" font-weight="400" text-anchor="end">DeepSeek V4 Flash</text>
+<path d="M210,238 H671.0 Q675.0,238 675.0,242 V252 Q675.0,256 671.0,256 H210 Z" fill="#2b2b2b"/>
+<text x="683.0" y="251.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">75%</text>
+<text x="718.8" y="251.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">9/12</text>
+<path d="M210,258 H309.3333333333333 Q313.3333333333333,258 313.3333333333333,262 V272 Q313.3333333333333,276 309.3333333333333,276 H210 Z" fill="#b8b8b8"/>
+<text x="321.3" y="271.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">17%</text>
+<text x="357.1" y="271.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">2/12</text>
+<text x="196.0" y="321.5" font-size="13.5" fill="#1f1f1f" font-weight="400" text-anchor="end">GLM-5.3 Flash</text>
+<path d="M210,298 H671.0 Q675.0,298 675.0,302 V312 Q675.0,316 671.0,316 H210 Z" fill="#2b2b2b"/>
+<text x="683.0" y="311.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">75%</text>
+<text x="718.8" y="311.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">9/12</text>
+<path d="M210,318 H464.33333333333337 Q468.33333333333337,318 468.33333333333337,322 V332 Q468.33333333333337,336 464.33333333333337,336 H210 Z" fill="#b8b8b8"/>
+<text x="476.3" y="331.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">42%</text>
+<text x="512.1" y="331.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">5/12</text>
+<line x1="24" y1="347.0" x2="876" y2="347.0" stroke="#efefef"/>
+<text x="196.0" y="381.5" font-size="13.5" fill="#1f1f1f" font-weight="600" text-anchor="end">All models</text>
+<path d="M210,358 H593.5 Q597.5,358 597.5,362 V372 Q597.5,376 593.5,376 H210 Z" fill="#2b2b2b"/>
+<text x="605.5" y="371.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">63%</text>
+<text x="641.3" y="371.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">30/48</text>
+<path d="M210,378 H348.0833333333333 Q352.0833333333333,378 352.0833333333333,382 V392 Q352.0833333333333,396 348.0833333333333,396 H210 Z" fill="#b8b8b8"/>
+<text x="360.1" y="391.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">23%</text>
+<text x="395.9" y="391.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">11/48</text>
+<text x="24.0" y="470.0" font-size="11.5" fill="#8a8a8a" font-weight="400" text-anchor="start">12 personas per model and style. Paired difference, all models: +40 points (95% CI 25 to 54).</text>
+</svg>

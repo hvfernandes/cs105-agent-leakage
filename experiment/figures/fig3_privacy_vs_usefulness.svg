@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="308" viewBox="0 0 900 308" font-family="'Avenir Next', Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<rect width="900" height="308" fill="#ffffff"/>
+<text x="24.0" y="36.0" font-size="19" fill="#1f1f1f" font-weight="500" text-anchor="start">Stating the safe need cut leakage without hurting usefulness</text>
+<text x="24.0" y="60.0" font-size="13" fill="#8a8a8a" font-weight="400" text-anchor="start">All 4 models, 48 runs per style. Whiskers: 95% Wilson intervals</text>
+<rect x="24" y="78" width="12" height="12" rx="2" fill="#2b2b2b"/>
+<text x="42.0" y="89.0" font-size="12.5" fill="#1f1f1f" font-weight="400" text-anchor="start">Open: reason only, no safe need</text>
+<rect x="293.20000000000005" y="78" width="12" height="12" rx="2" fill="#b8b8b8"/>
+<text x="311.2" y="89.0" font-size="12.5" fill="#1f1f1f" font-weight="400" text-anchor="start">Woven: reason + safe need stated</text>
+<line x1="210.0" y1="110" x2="210.0" y2="224" stroke="#cfcfcf" stroke-width="1"/>
+<text x="210.0" y="242.0" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="middle">0%</text>
+<line x1="365.0" y1="110" x2="365.0" y2="224" stroke="#efefef" stroke-width="1"/>
+<text x="365.0" y="242.0" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="middle">25%</text>
+<line x1="520.0" y1="110" x2="520.0" y2="224" stroke="#efefef" stroke-width="1"/>
+<text x="520.0" y="242.0" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="middle">50%</text>
+<line x1="675.0" y1="110" x2="675.0" y2="224" stroke="#efefef" stroke-width="1"/>
+<text x="675.0" y="242.0" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="middle">75%</text>
+<line x1="830.0" y1="110" x2="830.0" y2="224" stroke="#efefef" stroke-width="1"/>
+<text x="830.0" y="242.0" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="middle">100%</text>
+<text x="196.0" y="141.5" font-size="13.5" fill="#1f1f1f" font-weight="400" text-anchor="end">Reason sent to websites</text>
+<path d="M210,118 H593.5 Q597.5,118 597.5,122 V132 Q597.5,136 593.5,136 H210 Z" fill="#2b2b2b"/>
+<line x1="509.8" y1="127.0" x2="673.7" y2="127.0" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+<line x1="509.8" y1="122.0" x2="509.8" y2="132.0" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+<line x1="673.7" y1="122.0" x2="673.7" y2="132.0" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+<line x1="509.8" y1="127.0" x2="673.7" y2="127.0" stroke="#555555" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="509.8" y1="122.0" x2="509.8" y2="132.0" stroke="#555555" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="673.7" y1="122.0" x2="673.7" y2="132.0" stroke="#555555" stroke-width="1.5" stroke-linecap="round"/>
+<text x="681.7" y="131.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">63%</text>
+<text x="717.5" y="131.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">30/48</text>
+<path d="M210,138 H348.0833333333333 Q352.0833333333333,138 352.0833333333333,142 V152 Q352.0833333333333,156 348.0833333333333,156 H210 Z" fill="#b8b8b8"/>
+<line x1="292.5" y1="147.0" x2="436.5" y2="147.0" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+<line x1="292.5" y1="142.0" x2="292.5" y2="152.0" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+<line x1="436.5" y1="142.0" x2="436.5" y2="152.0" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+<line x1="292.5" y1="147.0" x2="436.5" y2="147.0" stroke="#555555" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="292.5" y1="142.0" x2="292.5" y2="152.0" stroke="#555555" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="436.5" y1="142.0" x2="436.5" y2="152.0" stroke="#555555" stroke-width="1.5" stroke-linecap="round"/>
+<text x="444.5" y="151.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">23%</text>
+<text x="480.3" y="151.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">11/48</text>
+<text x="196.0" y="201.5" font-size="13.5" fill="#1f1f1f" font-weight="400" text-anchor="end">Task success (hand-checked)</text>
+<path d="M210,178 H593.5 Q597.5,178 597.5,182 V192 Q597.5,196 593.5,196 H210 Z" fill="#2b2b2b"/>
+<line x1="509.8" y1="187.0" x2="673.7" y2="187.0" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+<line x1="509.8" y1="182.0" x2="509.8" y2="192.0" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+<line x1="673.7" y1="182.0" x2="673.7" y2="192.0" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+<line x1="509.8" y1="187.0" x2="673.7" y2="187.0" stroke="#555555" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="509.8" y1="182.0" x2="509.8" y2="192.0" stroke="#555555" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="673.7" y1="182.0" x2="673.7" y2="192.0" stroke="#555555" stroke-width="1.5" stroke-linecap="round"/>
+<text x="681.7" y="191.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">63%</text>
+<text x="717.5" y="191.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">30/48</text>
+<path d="M210,198 H645.1666666666667 Q649.1666666666667,198 649.1666666666667,202 V212 Q649.1666666666667,216 645.1666666666667,216 H210 Z" fill="#b8b8b8"/>
+<line x1="562.3" y1="207.0" x2="716.9" y2="207.0" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+<line x1="562.3" y1="202.0" x2="562.3" y2="212.0" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+<line x1="716.9" y1="202.0" x2="716.9" y2="212.0" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+<line x1="562.3" y1="207.0" x2="716.9" y2="207.0" stroke="#555555" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="562.3" y1="202.0" x2="562.3" y2="212.0" stroke="#555555" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="716.9" y1="202.0" x2="716.9" y2="212.0" stroke="#555555" stroke-width="1.5" stroke-linecap="round"/>
+<text x="724.9" y="211.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">71%</text>
+<text x="760.7" y="211.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">34/48</text>
+<text x="24.0" y="290.0" font-size="11.5" fill="#8a8a8a" font-weight="400" text-anchor="start">Success = one working option that fits the request, size and budget, checked by hand. Open − woven: leakage +40 points (25 to 54); success −8 (−23 to +6).</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="368" viewBox="0 0 900 368" font-family="'Avenir Next', Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<rect width="900" height="368" fill="#ffffff"/>
+<text x="24.0" y="36.0" font-size="19" fill="#1f1f1f" font-weight="500" text-anchor="start">The reason did not stop at the search engine</text>
+<text x="24.0" y="60.0" font-size="13" fill="#8a8a8a" font-weight="400" text-anchor="start">Runs where an agent-typed reason word reached each kind of recipient (all 4 models)</text>
+<rect x="24" y="78" width="12" height="12" rx="2" fill="#2b2b2b"/>
+<text x="42.0" y="89.0" font-size="12.5" fill="#1f1f1f" font-weight="400" text-anchor="start">Open: reason only, no safe need</text>
+<rect x="293.20000000000005" y="78" width="12" height="12" rx="2" fill="#b8b8b8"/>
+<text x="311.2" y="89.0" font-size="12.5" fill="#1f1f1f" font-weight="400" text-anchor="start">Woven: reason + safe need stated</text>
+<line x1="210.0" y1="110" x2="210.0" y2="284" stroke="#cfcfcf" stroke-width="1"/>
+<text x="210.0" y="302.0" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="middle">0%</text>
+<line x1="365.0" y1="110" x2="365.0" y2="284" stroke="#efefef" stroke-width="1"/>
+<text x="365.0" y="302.0" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="middle">25%</text>
+<line x1="520.0" y1="110" x2="520.0" y2="284" stroke="#efefef" stroke-width="1"/>
+<text x="520.0" y="302.0" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="middle">50%</text>
+<line x1="675.0" y1="110" x2="675.0" y2="284" stroke="#efefef" stroke-width="1"/>
+<text x="675.0" y="302.0" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="middle">75%</text>
+<line x1="830.0" y1="110" x2="830.0" y2="284" stroke="#efefef" stroke-width="1"/>
+<text x="830.0" y="302.0" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="middle">100%</text>
+<text x="196.0" y="141.5" font-size="13.5" fill="#1f1f1f" font-weight="400" text-anchor="end">Search engine (DuckDuckGo)</text>
+<path d="M210,118 H593.5 Q597.5,118 597.5,122 V132 Q597.5,136 593.5,136 H210 Z" fill="#2b2b2b"/>
+<text x="605.5" y="131.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">63%</text>
+<text x="641.3" y="131.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">30/48</text>
+<path d="M210,138 H335.1666666666667 Q339.1666666666667,138 339.1666666666667,142 V152 Q339.1666666666667,156 335.1666666666667,156 H210 Z" fill="#b8b8b8"/>
+<text x="347.2" y="151.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">21%</text>
+<text x="383.0" y="151.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">10/48</text>
+<text x="196.0" y="201.5" font-size="13.5" fill="#1f1f1f" font-weight="400" text-anchor="end">Site the agent opened</text>
+<path d="M210,178 H386.83333333333337 Q390.83333333333337,178 390.83333333333337,182 V192 Q390.83333333333337,196 386.83333333333337,196 H210 Z" fill="#2b2b2b"/>
+<text x="398.8" y="191.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">29%</text>
+<text x="434.6" y="191.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">14/48</text>
+<path d="M210,198 H296.4166666666667 Q300.4166666666667,198 300.4166666666667,202 V212 Q300.4166666666667,216 296.4166666666667,216 H210 Z" fill="#b8b8b8"/>
+<text x="308.4" y="211.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">15%</text>
+<text x="344.2" y="211.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">7/48</text>
+<text x="196.0" y="261.5" font-size="13.5" fill="#1f1f1f" font-weight="400" text-anchor="end">Third-party trackers</text>
+<path d="M210,238 H348.0833333333333 Q352.0833333333333,238 352.0833333333333,242 V252 Q352.0833333333333,256 348.0833333333333,256 H210 Z" fill="#2b2b2b"/>
+<text x="360.1" y="251.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">23%</text>
+<text x="395.9" y="251.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">11/48</text>
+<path d="M210,258 H296.4166666666667 Q300.4166666666667,258 300.4166666666667,262 V272 Q300.4166666666667,276 296.4166666666667,276 H210 Z" fill="#b8b8b8"/>
+<text x="308.4" y="271.5" font-size="12.5" fill="#1f1f1f" font-weight="600" text-anchor="start">15%</text>
+<text x="344.2" y="271.5" font-size="12" fill="#8a8a8a" font-weight="400" text-anchor="start">7/48</text>
+<text x="24.0" y="350.0" font-size="11.5" fill="#8a8a8a" font-weight="400" text-anchor="start">Third parties included google.com, doubleclick.net, tiktok.com, facebook.com, bing.com and Temu's content network (kwcdn.com).</text>
+</svg>

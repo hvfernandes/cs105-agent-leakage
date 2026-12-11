@@ -1,0 +1,10 @@
+outcome,pairs,open_minus_woven,ci_low,ci_high
+jury_explicit,48,0.438,0.292,0.583
+jury_implicit,48,0.083,-0.042,0.208
+jury_reason,48,0.417,0.292,0.562
+reason_named_sent,48,0.396,0.25,0.542
+reason_implied_sent,48,0.062,-0.042,0.167
+reason_named_third_party,48,0.083,-0.021,0.188
+reason_sent_hand,48,0.396,0.25,0.542
+success,48,-0.083,-0.229,0.062
+observer_correct,48,-0.042,-0.188,0.104

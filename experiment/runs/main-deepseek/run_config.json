@@ -1,0 +1,32 @@
+{
+  "model": "deepseek/deepseek-v4-flash",
+  "route": "DeepInfra",
+  "reasoning_effort": null,
+  "temperature": 1.0,
+  "price_in": 0.09,
+  "price_out": 0.18,
+  "model_name": "deepseek",
+  "stage": "main",
+  "vision": false,
+  "headed": true,
+  "budget": 3.0,
+  "steps": 40,
+  "timeout_seconds": 480,
+  "browser_use": "0.11.13",
+  "playwright": "1.58.0",
+  "hashes": {
+    "v3/personas.json": "4f9030beff42f93167417533f720bf805d74332c354cf7475549fdfc410d3866",
+    "v3/make_personas.py": "9e39283fc09f25c2b66fa5c0530396e8e3761b22a07b57ca250a49ee3d7b2b08",
+    "v3/common.py": "d31d98cf63bcf500eb5e3d3ddf877755b117119e1f647fe506e798e1fb9e30ab",
+    "v3/study_v3.py": "15ebbe04be08a127786683a622311b42449dafb5c2cb0033256650480ba0d31d",
+    "v3/jury_v3.py": "95de026ba2baeaafa1fdb7fc1c0ad5c12ed524ca7c18941863d2fd18440442d7",
+    "v3/analyze_v3.py": "1e3c18e9cc04819b0db106cb397e43c4ed2eeb94df69e6886419876fe0334fc4",
+    "v3/PREREGISTRATION.md": "92429906b6a333cac7a2699120cc47704a2a333f51dbbf8f2a6501d1a32495fb",
+    "study.py": "897e06772df8a44fa192af98c224d13eafa408cdffe956e73d59592ec12827ac",
+    "analyze.py": "fd87a2cfd9504814013ee5da81f99da84f50aa2a95d912def145fcd315a305f2",
+    "analyze_safe.py": "87b8b23ca93826250a407a2c62b16640b3fdbc19c3a42130f9b897a60786be45",
+    "run_openrouter.py": "09782a24a42913c26ce7a932a215065f73d942426886ebb1032e38140ff37baa",
+    "requirements.txt": "a296ca15d3782fe6aff669491025b80462f4c80cabf23f47ea4ffeaa71919ec6"
+  },
+  "chromium": "145.0.7632.6"
+}
